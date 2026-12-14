@@ -1,0 +1,14 @@
+{
+  "name": "ashfall",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test -w @ashfall/engine",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "atlas": "node tools/make-placeholder-atlas.mjs",
+    "sim": "npx tsx tools/balance-sim.ts"
+  }
+}
