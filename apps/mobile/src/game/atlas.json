@@ -1,0 +1,453 @@
+{
+  "width": 1024,
+  "height": 612,
+  "units": {
+    "bulwark": {
+      "size": 24,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 48,
+          "y": 0,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 144,
+          "y": 0,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 216,
+          "y": 0,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 288,
+          "y": 0,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 312,
+          "y": 0,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "sharpshooter": {
+      "size": 24,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 24,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 48,
+          "y": 24,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 144,
+          "y": 24,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 216,
+          "y": 24,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 288,
+          "y": 24,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 312,
+          "y": 24,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "medic": {
+      "size": 24,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 48,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 48,
+          "y": 48,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 144,
+          "y": 48,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 216,
+          "y": 48,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 288,
+          "y": 48,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 312,
+          "y": 48,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "raider": {
+      "size": 24,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 72,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 48,
+          "y": 72,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 144,
+          "y": 72,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 216,
+          "y": 72,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 288,
+          "y": 72,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 312,
+          "y": 72,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "crawler": {
+      "size": 24,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 96,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 48,
+          "y": 96,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 144,
+          "y": 96,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 216,
+          "y": 96,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 288,
+          "y": 96,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 312,
+          "y": 96,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "drone": {
+      "size": 24,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 120,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 48,
+          "y": 120,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 144,
+          "y": 120,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 216,
+          "y": 120,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 288,
+          "y": 120,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 312,
+          "y": 120,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "brute": {
+      "size": 40,
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 144,
+          "n": 2,
+          "fps": 3,
+          "loop": true
+        },
+        "walk": {
+          "x": 80,
+          "y": 144,
+          "n": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "x": 240,
+          "y": 144,
+          "n": 3,
+          "fps": 7.5,
+          "loop": false
+        },
+        "cast": {
+          "x": 360,
+          "y": 144,
+          "n": 3,
+          "fps": 6,
+          "loop": false
+        },
+        "hit": {
+          "x": 480,
+          "y": 144,
+          "n": 1,
+          "fps": 10,
+          "loop": false
+        },
+        "death": {
+          "x": 520,
+          "y": 144,
+          "n": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    }
+  },
+  "glyphs": {
+    "dmg": {
+      "y": 184,
+      "x": 0,
+      "w": 5,
+      "h": 7,
+      "chars": "0123456789+MIS"
+    },
+    "crit": {
+      "y": 191,
+      "x": 0,
+      "w": 5,
+      "h": 7,
+      "chars": "0123456789+MIS"
+    },
+    "heal": {
+      "y": 198,
+      "x": 0,
+      "w": 5,
+      "h": 7,
+      "chars": "0123456789+MIS"
+    },
+    "miss": {
+      "y": 205,
+      "x": 0,
+      "w": 5,
+      "h": 7,
+      "chars": "0123456789+MIS"
+    }
+  },
+  "misc": {
+    "barBg": {
+      "x": 0,
+      "y": 212,
+      "w": 16,
+      "h": 2
+    },
+    "barSquad": {
+      "x": 17,
+      "y": 212,
+      "w": 16,
+      "h": 2
+    },
+    "barEnemy": {
+      "x": 34,
+      "y": 212,
+      "w": 16,
+      "h": 2
+    },
+    "barShield": {
+      "x": 51,
+      "y": 212,
+      "w": 16,
+      "h": 2
+    },
+    "shadow": {
+      "x": 68,
+      "y": 212,
+      "w": 14,
+      "h": 3
+    },
+    "shadowBig": {
+      "x": 83,
+      "y": 212,
+      "w": 26,
+      "h": 4
+    },
+    "taunt": {
+      "x": 110,
+      "y": 212,
+      "w": 5,
+      "h": 7
+    },
+    "mark": {
+      "x": 116,
+      "y": 212,
+      "w": 7,
+      "h": 7
+    },
+    "spark": {
+      "x": 124,
+      "y": 212,
+      "w": 7,
+      "h": 7
+    },
+    "healFx": {
+      "x": 132,
+      "y": 212,
+      "w": 7,
+      "h": 7
+    }
+  },
+  "bg": {
+    "sky": {
+      "x": 0,
+      "y": 228,
+      "w": 320,
+      "h": 96
+    },
+    "skyline": {
+      "x": 0,
+      "y": 324,
+      "w": 320,
+      "h": 96
+    },
+    "ruins": {
+      "x": 0,
+      "y": 420,
+      "w": 320,
+      "h": 96
+    },
+    "ground": {
+      "x": 0,
+      "y": 516,
+      "w": 320,
+      "h": 96
+    }
+  }
+}

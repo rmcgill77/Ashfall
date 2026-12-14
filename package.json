@@ -10,5 +10,8 @@
     "typecheck": "npm run typecheck --workspaces --if-present",
     "atlas": "node tools/make-placeholder-atlas.mjs",
     "sim": "npx tsx tools/balance-sim.ts"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0"
   }
 }
